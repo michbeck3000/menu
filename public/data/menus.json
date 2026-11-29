@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-28T08:56:54.458Z",
+  "updatedAt": "2026-11-29T08:50:49.486Z",
   "days": {
     "monday": [
       {
-        "name": "Hähnchengeschnetzeltes",
+        "name": "Lasagne Bolognese",
         "price": "9,20 €",
-        "description": "in Rotweinsoße und Langkornreis",
+        "description": "mit Béchamel und mediterranem Gemüse",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Falafelbällchen",
-        "price": "8,90 €",
-        "description": "mit Cous-Cous und Aubergine-Tomatenragout",
+        "name": "Knusperschnitzel",
+        "price": "8,60 €",
+        "description": "mit Rahmerbsen und Kräuterpüree",
         "bistro": "Bio-City",
-        "type": "vegan"
+        "type": "vegetarian"
       },
       {
         "name": "Rührei mit Kartoffeln und Rahmspinat",
@@ -68,21 +68,21 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Linseneintopf mit Bockwurstscheiben",
+        "name": "Rosenkohltopf mit Quorn",
         "price": "4,50 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Kürbis-Paprika-Curry mit Kichererbsen dazu Reismischung",
-        "price": "8,30 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
       },
       {
-        "name": "Geflügelfleischbällchen in Sahnesauce AW,G dazu Kartoffelpüree und Erbsen-Möhrengemüse",
+        "name": "Bunte Spirelli mit Kürbis, Blattspinat und Walnusse ( Feta Käse)",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Putenschnitzel mit brauner Sauce dazu Bratkartoffeln und Bohnenmischung",
         "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
@@ -91,18 +91,18 @@
     ],
     "tuesday": [
       {
-        "name": "Boeuf Bourguignon",
+        "name": "Marokkanisches Huhn",
         "price": "9,20 €",
-        "description": "mit Herzoginkartoffeln und Schmorgemüse",
+        "description": "mit Cous Cous und Limetten Dip",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Soja-Pilzgulasch",
-        "price": "8,60 €",
-        "description": "mit Semmelknödel",
+        "name": "Katsu Curry",
+        "price": "8,90 €",
+        "description": "mit Langkornreis",
         "bistro": "Bio-City",
-        "type": "vegetarian"
+        "type": "vegan"
       },
       {
         "name": "Bandnudeln mit Zucchini-Champignongemüse und Käsesoße",
@@ -156,29 +156,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Brokkoli-Käse-Suppe mit roten Linsen",
+        "name": "Pilztopf Stroganoff Art mit Gewürzgurke, Rote Beete und Kartoffeln",
         "price": "4,50 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegetarian"
-      },
-      {
-        "name": "Kartoffelgnocchi mit Tomaten-Zucchini-Sauce dazu Mozzarella",
-        "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
       },
       {
-        "name": "Gebratene Fleischkäsescheibe mit Zwiebelsauce dazu Kartoffelpürree und Rosenkohl",
+        "name": "Mozzarella sticks dazu Couscous mit Zucchini und Tomate und Salatgarnitur",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegetarian"
+      },
+      {
+        "name": "Cheese Burger mit Pommes frites",
         "price": "8,30 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Hirschgulasch mit Preiselbeeren dazu Blumenkohl und Spätzle",
-        "price": "12,40 €",
+        "name": "Maispoulardenbrust mit Chili-Käse-Sauce dazu Kartoffelgratin und Spitzkohl",
+        "price": "11,90 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -186,18 +186,18 @@
     ],
     "wednesday": [
       {
-        "name": "Hähnchenschnitzel",
+        "name": "Hähnchenschnitzel `Hollandaise´",
         "price": "9,20 €",
-        "description": "an gebackenen Drillingen und Paprikasauce",
+        "description": "mit Buttergemüse und Rösti",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Gnocchipfanne mediterranem Gemüse und Kräuterdip",
-        "price": "8,60 €",
-        "description": "",
+        "name": "Falafel-Taler",
+        "price": "8,90 €",
+        "description": "mit Grillgemüse, Bulgur und Hummus",
         "bistro": "Bio-City",
-        "type": "vegetarian"
+        "type": "vegan"
       },
       {
         "name": "Kartoffeltaschen mit Frischkäsefüllung, dazu Blattspinat",
@@ -251,29 +251,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Gulaschtopf mit Kartoffeln und Pilze",
+        "name": "Soljanka mit Sauerrahm und Zitrone",
         "price": "4,50 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Avocado Quinoa Burger dazu Salat",
+        "name": "Qourn Bratwurst mit Curry Paprika Sauce dazu Pommes frites",
         "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
       },
       {
-        "name": "Frühlingsrolle mit Hähnchen dazu Reis und Asia-Gemüseragout",
+        "name": "Nudelauflauf mit Schinken dazu Käse-Brokkoli-Sauce",
         "price": "8,30 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Schweinefilet mit Letscho dazu Pommes frites",
-        "price": "11,90 €",
+        "name": "Zanderfilet mit Risotto und Blattspinat dazu Tomatensauce",
+        "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -281,18 +281,18 @@
     ],
     "thursday": [
       {
-        "name": "Matjes Hausfrauenart",
+        "name": "Schlemmerfilet `Bordelaise´",
         "price": "9,20 €",
-        "description": "mit Salzkartoffeln",
+        "description": "mit Petersilienkartoffeln und Dillquark",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Kichererbsen-Kürbis-Curry",
-        "price": "8,90 €",
-        "description": "mit Cous Cous und Erdnuss",
+        "name": "Vegetarisches Gyros",
+        "price": "8,60 €",
+        "description": "mit Djuvec-Reis und Tomaten-Zucchiniragout",
         "bistro": "Bio-City",
-        "type": "vegan"
+        "type": "vegetarian"
       },
       {
         "name": "Süßkartoffel-Gemüse-Curry mit Reis",
@@ -346,28 +346,28 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Erbseneintopf mit Röstzwiebeln und Räuchertofu",
+        "name": "Couscous Curry Suppe mit grünen Bohnen",
         "price": "4,50 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
       },
       {
-        "name": "Reispfanne mit Gemüse dazu Halloumi",
+        "name": "Tellerrösti mit Pilzragout und Käse überbacken dazu Blattpinat mit Sonnenblumenkerne",
         "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
-        "type": "vegetarian"
+        "type": "vegan"
       },
       {
-        "name": "Spirelli mit gebratener Wurstscheiben und Tomatensauce dazu Reibekäse",
-        "price": "8,30 €",
+        "name": "Bratwurst mit Bayrisch Kraut dazu Kartoffelpüree",
+        "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Gebratene Entenkeule mit Rotkohl dazu Kartoffelklöße",
+        "name": "Kalbshüft Steak mit Pilzen, Bohnen im Speckmantel und Backkartoffeln",
         "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
@@ -376,16 +376,16 @@
     ],
     "friday": [
       {
-        "name": "Rindergulasch",
+        "name": "Zartgebackene Hähnchenkeule und Risolée und Paprikagemüse",
         "price": "9,20 €",
-        "description": "mit Champignons und Semmelknödel",
+        "description": "",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Blumenkohl-Falafel",
+        "name": "Gemüsefrikadelle",
         "price": "8,60 €",
-        "description": "an Zitronenreis und Korianderdip",
+        "description": "mit Gemüseragout und Kräuterdip",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
@@ -441,21 +441,21 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Süßkartoffelsuppe mit Paprika und Rucola",
+        "name": "Kartoffelsuppe mit Bockwurstscheiben",
         "price": "4,50 €",
         "description": "",
         "bistro": "Tafelwerk",
-        "type": "vegetarian"
+        "type": "meat"
       },
       {
-        "name": "Kartoffel-Karotten-Stampf mit Rote Beete Sticks und Petersiliensauce",
+        "name": "Kichererbsencurry mit Paprika und Erdnüsse dazu Reis",
         "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
       },
       {
-        "name": "Hähnchen drum sticks mit mexikanischer Gemüsemischung dazu Reis",
+        "name": "Rindergulasch mit Klöße und Rotkohl",
         "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
