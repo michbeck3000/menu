@@ -25,9 +25,9 @@ DAY_MAP = {
 }
 
 WEEKLY_SPECIAL = {
-    "dish": "HIRSCH-GULASCH MIT BUTTERSPÄTZLE",
-    "description": "in einer Sauce mit Chompignons, Austernseitlingen, Stockschwämmchen, verfeinert mit Wildpreiselbeeren",
-    "price": "9,90 €",
+    "dish": "ENTENBRUST MIT ROTKOHL",
+    "description": "dazu Kartoffelklöße",
+    "price": "8,90 €",
     "isWeeklySpecial": True
 }
 
@@ -41,17 +41,17 @@ MANUAL_MODE = True
 MANUAL_MENU = {
     'monday': [
         {
-            'name': 'SCHNITZEL „WIENER ART“ MIT WALDPILZ-RAHMSAUCE',
+            'name': 'CHICKEN NUGGETS MIT POMMES FRITES',
             'price': '7,50 €',
-            'description': 'dazu Salzkartoffeln und eine Salatbeilage',
+            'description': 'und Trüffel-Mayonnaise',
             'type': 'meat'
         }
     ],
     'tuesday': [
         {
-            'name': 'PAPPARDELLE „WALLNUSS & PESTO“',
+            'name': 'KÄSESPÄTZLE MIT RÖSTZWIEBELN',
             'price': '7,50 €',
-            'description': 'mit Kirschtomaten und grünem Pesto a la Genovese',
+            'description': 'auf Wunsch auch mit Schmorzwiebeln',
             'type': 'vegetarian'
         }
     ],
@@ -65,17 +65,17 @@ MANUAL_MENU = {
     ],
     'thursday': [
         {
-            'name': 'HERBST-BOWL MIT KÜRBIS-FALAFEL',
+            'name': 'SALATMIX „FELD & WALD“',
             'price': '7,50 €',
-            'description': 'Salatmix mit nussig-aromatischer Vinaigrette, dazu Quinoa-Mix mit Tomatenwürfeln, dicken Bohnen, Kichererbsen, grünem Curry, Paprikawürfeln und Kürbiskernen',
-            'type': 'vegan'
+            'description': 'Feldsalat und Rucola mit gebratenen Champignons, Cherrytomaten, Walnüssen, Hartkäse und Balsamico-Dressing',
+            'type': 'vegetarian'
         }
     ],
     'friday': [
         {
-            'name': 'SEELACHSFILET MIT POMMES FRITES UND REMOULADE',
+            'name': 'SEELACHSFILET MIT KARTOFFEL-GURKENSALAT',
             'price': '7,50 €',
-            'description': '',
+            'description': 'und Remoulade',
             'type': 'meat'
         }
     ]
