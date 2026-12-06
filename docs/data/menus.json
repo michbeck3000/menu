@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:56:50.715Z",
+  "updatedAt": "2026-12-06T23:13:50.438Z",
   "days": {
     "monday": [
       {
@@ -17,25 +17,25 @@
         "type": "vegetarian"
       },
       {
-        "name": "Spaghetti mit Ratatouille Gemüse und geriebenem Hartkäse",
-        "price": "6,80 €",
+        "name": "Bandnudeln mit Rahmchampignons und Reibekäse",
+        "price": "7,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "vegetarian"
       },
       {
-        "name": "Schweinefilet mit Wedges und Gemüse",
+        "name": "Kohlroulade mit Kartoffeln",
         "price": "8,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "meat"
       },
       {
-        "name": "Kürbis-Kokosmilchcremesuppe mit Croutons",
+        "name": "Tomatencremesuppe mit Tortellini Einlage",
         "price": "5,00 € (klein 2,70 €)",
         "description": "",
         "bistro": "Fraunhofer",
-        "type": "vegan"
+        "type": "vegetarian"
       },
       {
         "name": "Schopskasalat mit Schafskäse und Baguette ,",
@@ -105,21 +105,21 @@
         "type": "vegetarian"
       },
       {
-        "name": "Spinat-Gemüse-Lasagne",
+        "name": "Rote Beete Sticks mit Backkartoffeln, Kräuterquark und Salat",
         "price": "7,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "vegetarian"
       },
       {
-        "name": "Rindfleisch-Käse Burger mit Pommes",
+        "name": "Schweinesteak Strindberg mit Kroketten und Erbsen",
         "price": "8,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "meat"
       },
       {
-        "name": "Grießbrei mit Kirschen und Zimtzucker",
+        "name": "Milchreis mit Apfelmus und Zimtzucker",
         "price": "5,00 € (klein 2,70 €)",
         "description": "",
         "bistro": "Fraunhofer",
@@ -200,25 +200,25 @@
         "type": "vegetarian"
       },
       {
-        "name": "Mac&Cheese mit Rohkostsalat",
-        "price": "6,80 €",
+        "name": "Käse Spätzle mit Röstzwiebeln und Salat",
+        "price": "7,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "vegetarian"
       },
       {
-        "name": "Schweinebraten mit Bohnen/Rosenkohl und Böhmischen Knödeln",
+        "name": "Hühnerfrikassee mit Reis und Mischgemüse",
         "price": "8,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "meat"
       },
       {
-        "name": "Linseneintopf mit Kasseler",
-        "price": "5,00 € (klein 2,70 €)",
+        "name": "Eierkuchen mit Apfelmus und Zimtzucker",
+        "price": "4,00 € (klein 3,00 €)",
         "description": "",
         "bistro": "Fraunhofer",
-        "type": "meat"
+        "type": "vegetarian"
       },
       {
         "name": "Eierfrikassee mit Gemüse und Reis",
@@ -295,21 +295,21 @@
         "type": "vegetarian"
       },
       {
-        "name": "Tellerrösti gratiniert mit Gemüse und Käse, dazu Salat",
-        "price": "7,00 €",
+        "name": "Gebratene Asia Gemüse-Nudeln mit Sweet Chilisoße und Röstzwiebeln",
+        "price": "6,80 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "vegetarian"
       },
       {
-        "name": "Jägerschnitzel mit Spirelli, Tomatensoße und Reibekäse",
-        "price": "7,00 €",
+        "name": "Hähnchen Cordon Bleu mit Pommes und Salat",
+        "price": "8,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "meat"
       },
       {
-        "name": "Hühner-Nudeleintopf",
+        "name": "Erbseneintopf mit Bockwurstscheiben",
         "price": "5,00 € (klein 2,70 €)",
         "description": "",
         "bistro": "Fraunhofer",
@@ -383,14 +383,14 @@
         "type": "vegetarian"
       },
       {
-        "name": "Frühlingsrolle mit gebratenem Gemüsereis",
+        "name": "Schupfnudel-Gemüsepfanne mit Hirtenkäsewürfel",
         "price": "7,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "vegetarian"
       },
       {
-        "name": "Fleischkäse mit Spiegelei, Kartoffelpüree und Rohkostsalat",
+        "name": "Boulette mit Kartoffelpüree und Bohnen",
         "price": "8,00 €",
         "description": "",
         "bistro": "Fraunhofer",
