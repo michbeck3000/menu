@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-05T09:11:18.257Z",
+  "updatedAt": "2026-12-06T08:56:50.715Z",
   "days": {
     "monday": [
       {
-        "name": "Lasagne Bolognese",
+        "name": "Teriyaki Chicken",
         "price": "9,20 €",
-        "description": "mit Béchamel und mediterranem Gemüse",
+        "description": "mit Wokgemüse und Basmatireis",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Knusperschnitzel",
+        "name": "Käsespätzle",
         "price": "8,60 €",
-        "description": "mit Rahmerbsen und Kräuterpüree",
+        "description": "mit Feldgemüse und Röstzwiebeln",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
@@ -91,18 +91,18 @@
     ],
     "tuesday": [
       {
-        "name": "Marokkanisches Huhn",
+        "name": "Rinderroulade",
         "price": "9,20 €",
-        "description": "mit Cous Cous und Limetten Dip",
+        "description": "mit Petersilienkartoffeln und Rotkraut",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Katsu Curry",
-        "price": "8,90 €",
-        "description": "mit Langkornreis",
+        "name": "Gemüselasagne",
+        "price": "8,60 €",
+        "description": "mit Tomatenragout",
         "bistro": "Bio-City",
-        "type": "vegan"
+        "type": "vegetarian"
       },
       {
         "name": "Spinat-Gemüse-Lasagne",
@@ -186,18 +186,18 @@
     ],
     "wednesday": [
       {
-        "name": "Hähnchenschnitzel `Hollandaise´",
+        "name": "Thailändisches Hähnchencurry",
         "price": "9,20 €",
-        "description": "mit Buttergemüse und Rösti",
+        "description": "mit Gemüse an Wildreis",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Falafel-Taler",
-        "price": "8,90 €",
-        "description": "mit Grillgemüse, Bulgur und Hummus",
+        "name": "Nudel-Auflauf",
+        "price": "8,60 €",
+        "description": "mit geräuchertem Tofu und Gemüse",
         "bistro": "Bio-City",
-        "type": "vegan"
+        "type": "vegetarian"
       },
       {
         "name": "Mac&Cheese mit Rohkostsalat",
@@ -281,16 +281,16 @@
     ],
     "thursday": [
       {
-        "name": "Schlemmerfilet `Bordelaise´",
+        "name": "Schlankwels",
         "price": "9,20 €",
-        "description": "mit Petersilienkartoffeln und Dillquark",
+        "description": "an Fenchelrahm und Kräuterkartoffeln",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Vegetarisches Gyros",
+        "name": "Spinat-Ricotta Knödel",
         "price": "8,60 €",
-        "description": "mit Djuvec-Reis und Tomaten-Zucchiniragout",
+        "description": "an Champignonrahm und Karottensalat",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
@@ -369,16 +369,16 @@
     ],
     "friday": [
       {
-        "name": "Zartgebackene Hähnchenkeule und Risolée und Paprikagemüse",
+        "name": "Kross gebackener Krustenbraten",
         "price": "9,20 €",
-        "description": "",
+        "description": "an Weinkraut, herzhaften Klößen und Kümmeljus",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Gemüsefrikadelle",
+        "name": "Schupfnudeln-Gemüsepfanne",
         "price": "8,60 €",
-        "description": "mit Gemüseragout und Kräuterdip",
+        "description": "mit Basilikumquark",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
