@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:13:50.438Z",
+  "updatedAt": "2026-12-07T09:54:35.692Z",
   "days": {
     "monday": [
       {
@@ -38,14 +38,14 @@
         "type": "vegetarian"
       },
       {
-        "name": "Schopskasalat mit Schafskäse und Baguette ,",
+        "name": "Reisnudelpfanne Olive und Feta mit Krautsalat und Dip",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
       },
       {
-        "name": "Nudel-Wurstauflauf",
+        "name": "Wiener Würstchen mit Kartoffelsalat",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
@@ -68,21 +68,21 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Rosenkohltopf mit Quorn",
-        "price": "4,50 €",
+        "name": "Gulaschsuppe mit Paprika und Kartoffeln",
+        "price": "5,10 €",
         "description": "",
         "bistro": "Tafelwerk",
-        "type": "vegan"
+        "type": "meat"
       },
       {
-        "name": "Bunte Spirelli mit Kürbis, Blattspinat und Walnusse ( Feta Käse)",
+        "name": "– Falafel Edamame dazu pikanter Hummus und Gemüsebulgur",
         "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
       },
       {
-        "name": "Putenschnitzel mit brauner Sauce dazu Bratkartoffeln und Bohnenmischung",
+        "name": "Putenbraten mit PestosauceAllergene und Zusatzstoffe: dazu Paprika – Mais – Gemüse und Reis",
         "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
@@ -126,18 +126,18 @@
         "type": "vegetarian"
       },
       {
-        "name": "Gebratene Maultaschen-Gemüsepfanne mit Kräuterquark",
+        "name": "Ofenkartoffel mit Kräuterquark und Tomatensalat",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
       },
       {
-        "name": "Leberkäse mit Erbsen und Kartoffeln",
+        "name": "Hähnchengeschnetzeltes mit Pilzen und Spätzle",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
+        "type": "meat"
       },
       {
         "name": "KÄSESPÄTZLE MIT RÖSTZWIEBELN",
@@ -156,28 +156,35 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Pilztopf Stroganoff Art mit Gewürzgurke, Rote Beete und Kartoffeln",
-        "price": "4,50 €",
+        "name": "Fischtopf mit TomateAllergene und Zusatzstoffe:",
+        "price": "5,10 €",
         "description": "",
         "bistro": "Tafelwerk",
-        "type": "vegan"
+        "type": "fish"
       },
       {
-        "name": "Mozzarella sticks dazu Couscous mit Zucchini und Tomate und Salatgarnitur",
-        "price": "8,30 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegetarian"
-      },
-      {
-        "name": "Cheese Burger mit Pommes frites",
-        "price": "8,30 €",
+        "name": "Milchreis mit Apfelmus und Zimtzucker",
+        "price": "7,50 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Maispoulardenbrust mit Chili-Käse-Sauce dazu Kartoffelgratin und Spitzkohl",
+        "name": "Chili sin carne mit Reis",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Schweineschnitzel mit Rahmpilze dazu Pommes frites",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Wildgulasch mit Kartoffelgratin dazu Rosenkohl",
         "price": "11,90 €",
         "description": "",
         "bistro": "Tafelwerk",
@@ -221,14 +228,14 @@
         "type": "vegetarian"
       },
       {
-        "name": "Eierfrikassee mit Gemüse und Reis",
+        "name": "Tortelinisalat mit Brokkoli-Käsenuggets",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
       },
       {
-        "name": "Schweinesteak mit Rahm-Bohnen und Spätzle",
+        "name": "Hackbällchen mit Tomatensoße und Nudelsalat",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
@@ -251,32 +258,32 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Soljanka mit Sauerrahm und Zitrone",
-        "price": "4,50 €",
+        "name": "Tomaten Gemüse Suppe mit NudelnAllergene und Zusatzstoffe:",
+        "price": "5,10 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Qourn Bratwurst mit Curry Paprika Sauce dazu Pommes frites",
-        "price": "8,60 €",
+        "name": "– Paprika mit Couscousfülle dazu Spinat mit Dicken Bohnen",
+        "price": "8,30 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
       },
       {
-        "name": "Nudelauflauf mit Schinken dazu Käse-Brokkoli-Sauce",
+        "name": "Arbeiterschnitzel Panierte Fleischkäsescheibe mit Spiegelei dazu Kartoffel-Gurkensalat",
         "price": "8,30 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Zanderfilet mit Risotto und Blattspinat dazu Tomatensauce",
+        "name": "Thunfischfilet mit gebackenen Kartoffelscheiben dazu Salat",
         "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
-        "type": "meat"
+        "type": "fish"
       }
     ],
     "thursday": [
@@ -316,11 +323,18 @@
         "type": "meat"
       },
       {
-        "name": "Gulaschtag Schwein / Geflügel / Vegetarisch",
-        "price": "8,50 €",
+        "name": "Überbackene Semmelknödel mit Mischgemüse",
+        "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
+      },
+      {
+        "name": "Backfisch mit Remoulade und Gemüsereis",
+        "price": "8,00 €",
+        "description": "",
+        "bistro": "Nationalbibliothek",
+        "type": "meat"
       },
       {
         "name": "SALATMIX „FELD & WALD“",
@@ -339,28 +353,28 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Couscous Curry Suppe mit grünen Bohnen",
-        "price": "4,50 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegan"
-      },
-      {
-        "name": "Tellerrösti mit Pilzragout und Käse überbacken dazu Blattpinat mit Sonnenblumenkerne",
-        "price": "8,60 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegan"
-      },
-      {
-        "name": "Bratwurst mit Bayrisch Kraut dazu Kartoffelpüree",
-        "price": "8,60 €",
+        "name": "Grüne Bohneneintopf mit Rindfleisch",
+        "price": "5,10 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Kalbshüft Steak mit Pilzen, Bohnen im Speckmantel und Backkartoffeln",
+        "name": "– Tortellini mit Gemüsefülle dazu Tomaten-Gemüse-Ragout ( geriebener Hartkäse )",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Schweinefleischbulette mit brauner Sauce dazu Kartoffelpüree dazu Mischgemüse",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Gebratene Entenkeule mit Rotkohl dazu Kartoffelklöße",
         "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
@@ -397,14 +411,14 @@
         "type": "meat"
       },
       {
-        "name": "Gemüsefrikadellen mit fruchtigem Curryrisotto",
+        "name": "Tomaten-Spinatlasagne",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
       },
       {
-        "name": "Fischstäbchen mit Kartoffelbrei und Kräutersoße",
+        "name": "Hähnchenkeulen mit Rotkraut und Kartoffeln",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
@@ -427,22 +441,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Kartoffelsuppe mit Bockwurstscheiben",
-        "price": "4,50 €",
+        "name": "Indische Spinat-Kichererbsensuppe",
+        "price": "5,10 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       },
       {
-        "name": "Kichererbsencurry mit Paprika und Erdnüsse dazu Reis",
+        "name": "Gebackener Camembert dazu Blattspinat mit Kürbis und Laugengebäck",
         "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
-        "type": "vegan"
+        "type": "meat"
       },
       {
-        "name": "Rindergulasch mit Klöße und Rotkohl",
+        "name": "Hähnchengeschnetzeltes Gyros Art mit Reisnudeln dazu Paprika-Zucchini-Gemüse",
         "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Schweinefilet mit Gorgonzolasauce dazu Brokkoli und Kartoffelgratin",
+        "price": "11,90 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
