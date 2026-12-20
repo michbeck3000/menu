@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-19T06:24:32.916Z",
+  "updatedAt": "2026-12-20T06:31:57.394Z",
   "days": {
     "monday": [
       {
-        "name": "Hähnchen-Gemüsepfanne",
-        "price": "9,20 €",
-        "description": "mit Ofenkartoffeln und Kräuterdip",
+        "name": "Hähnchen Cordon Bleu",
+        "price": "8,50 €",
+        "description": "mit Rosenkohl und Risoléekartoffeln",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Kichererbsenragout",
-        "price": "8,90 €",
-        "description": "mit Gemüse-Bulgur und Falafelbällchen",
+        "name": "Spinat-Ricotta-Knödel",
+        "price": "8,50 €",
+        "description": "mit Rahmwurzelgemüse",
         "bistro": "Bio-City",
-        "type": "vegan"
+        "type": "vegetarian"
       },
       {
         "name": "Gebackener Hirtenkäse mit Rissole Kartoffeln und Kräuterquark",
@@ -91,16 +91,16 @@
     ],
     "tuesday": [
       {
-        "name": "Pikantes Hähnchen-Kürbis-Curry",
-        "price": "9,20 €",
-        "description": "mit Reis",
+        "name": "Süßkartoffelcurry",
+        "price": "8,50 €",
+        "description": "mit Hähnchenstreifen, gemischtem Gemüse und Reis",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Winterliches Pilzragout",
-        "price": "8,60 €",
-        "description": "mit Maronen, Räuchertofu und Böhmischen Knödeln",
+        "name": "Gemüselasagne",
+        "price": "8,50 €",
+        "description": "mit mediterranem Gemüse",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
@@ -179,18 +179,11 @@
     ],
     "wednesday": [
       {
-        "name": "Gebackener Burrito",
-        "price": "9,20 €",
-        "description": "mit Pulled Chicken, Kidneybohnen und Barbecue, dazu Salat von der Salatbar",
+        "name": "Schlemmerbuffet – alles muss raus!",
+        "price": "",
+        "description": "",
         "bistro": "Bio-City",
         "type": "meat"
-      },
-      {
-        "name": "Warmer Hirtenkäse",
-        "price": "8,60 €",
-        "description": "mit provenzalischem Gemüseragout und Gnocchi",
-        "bistro": "Bio-City",
-        "type": "vegetarian"
       },
       {
         "name": "Reispfanne mit Gemüse und Blumenkohl Falafel",
@@ -253,18 +246,11 @@
     ],
     "thursday": [
       {
-        "name": "Bulette",
-        "price": "9,20 €",
-        "description": "mit Kartoffelstampf und Rahmwirsing",
+        "name": "Weihnachtspause",
+        "price": "",
+        "description": "Vom 24.12. bis 03.01. ist die Kantine geschlossen. Wir wünschen Ihnen schöne Feiertage! Ab Montag, 04.01., kochen wir wieder für Sie.",
         "bistro": "Bio-City",
         "type": "meat"
-      },
-      {
-        "name": "Pflanzliche Hackbällchen „Toskana“",
-        "price": "8,60 €",
-        "description": "mit Mozzarella und Pasta",
-        "bistro": "Bio-City",
-        "type": "vegetarian"
       },
       {
         "name": "Kokos-Gemüsecurry mit Süßkartoffeln und Reis",
@@ -327,18 +313,11 @@
     ],
     "friday": [
       {
-        "name": "Geflügelgulasch",
-        "price": "9,20 €",
-        "description": "mit Semmelknödeln und Rotkraut",
+        "name": "1. Weihnachtstag",
+        "price": "",
+        "description": "Vom 24.12. bis 03.01. ist die Kantine geschlossen. Wir wünschen Ihnen schöne Feiertage! Ab Montag, 04.01., kochen wir wieder für Sie.",
         "bistro": "Bio-City",
         "type": "meat"
-      },
-      {
-        "name": "Kartoffelauflauf",
-        "price": "8,60 €",
-        "description": "mit Rosenkohl und Ziegenkäse",
-        "bistro": "Bio-City",
-        "type": "vegetarian"
       },
       {
         "name": "Tortellini-Gemüsepfanne mit Pesto und Rucola",
@@ -395,19 +374,19 @@
   },
   "bistros": {
     "Bio-City": {
-      "updatedAt": "2026-12-19T06:24:50.990Z"
+      "updatedAt": "2026-12-20T06:32:17.721Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-19T06:24:50.990Z"
+      "updatedAt": "2026-12-20T06:32:17.721Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-19T06:24:50.990Z"
+      "updatedAt": "2026-12-20T06:32:17.721Z"
     },
     "Nationalbibliothek": {
-      "updatedAt": "2026-12-19T06:24:50.990Z"
+      "updatedAt": "2026-12-20T06:32:17.721Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-19T06:24:50.990Z"
+      "updatedAt": "2026-12-20T06:32:17.721Z"
     }
   }
 }
