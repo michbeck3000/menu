@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:31:57.394Z",
+  "updatedAt": "2026-12-21T07:20:52.641Z",
   "days": {
     "monday": [
       {
@@ -17,25 +17,25 @@
         "type": "vegetarian"
       },
       {
-        "name": "Gebackener Hirtenkäse mit Rissole Kartoffeln und Kräuterquark",
+        "name": "Omelette gefüllt mit Blattspinat, Gemüse und Käse",
         "price": "7,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "vegetarian"
       },
       {
-        "name": "Schweinegulasch mit Semmelknödel und Rosenkohl/Bohnen",
+        "name": "Königsberger Klopse mit Kartoffeln und rote Beete Salat",
         "price": "8,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "meat"
       },
       {
-        "name": "Kürbis-Pastinakencremesuppe mit Croutons",
+        "name": "Soljanka",
         "price": "5,00 € (klein 2,70 €)",
         "description": "",
         "bistro": "Fraunhofer",
-        "type": "vegan"
+        "type": "meat"
       },
       {
         "name": "Blumenkohl-Nudelauflauf",
@@ -105,25 +105,32 @@
         "type": "vegetarian"
       },
       {
-        "name": "Gemüseschnitzel mit Kartoffelpüree und Möhrengemüse",
+        "name": "Spaghetti mit PestoL, Rucola und Hartkäse",
         "price": "7,00 €",
         "description": "",
         "bistro": "Fraunhofer",
-        "type": "vegan"
+        "type": "vegetarian"
       },
       {
-        "name": "Backfisch mit Pommes und Remoulade",
+        "name": "Currywurst mit Pommes und Salat",
         "price": "8,00 €",
         "description": "",
         "bistro": "Fraunhofer",
         "type": "meat"
       },
       {
-        "name": "Grießbrei mit Kirschen und Zimtzucker",
-        "price": "5,00 € (klein 2,70 €)",
+        "name": "Wir wünschen allen eine schöne Weihnachtszeit und einen guten Rutsch in das",
+        "price": "",
         "description": "",
         "bistro": "Fraunhofer",
-        "type": "vegetarian"
+        "type": "meat"
+      },
+      {
+        "name": "Ab dem 04.01.2027 sind wir wieder für euch da.",
+        "price": "",
+        "description": "",
+        "bistro": "Fraunhofer",
+        "type": "meat"
       },
       {
         "name": "Gurkensalat mit Kartoffeln und Rührei",
@@ -186,27 +193,6 @@
         "type": "meat"
       },
       {
-        "name": "Reispfanne mit Gemüse und Blumenkohl Falafel",
-        "price": "7,00 €",
-        "description": "",
-        "bistro": "Fraunhofer",
-        "type": "vegan"
-      },
-      {
-        "name": "Spaghetti Bolognese mit Reibekäse",
-        "price": "8,00 €",
-        "description": "",
-        "bistro": "Fraunhofer",
-        "type": "meat"
-      },
-      {
-        "name": "Kartoffelsuppe mit Bockwurstscheiben",
-        "price": "5,00 € (klein 2,70 €)",
-        "description": "",
-        "bistro": "Fraunhofer",
-        "type": "meat"
-      },
-      {
         "name": "Gemüselasagne",
         "price": "7,50 €",
         "description": "",
@@ -251,27 +237,6 @@
         "description": "Vom 24.12. bis 03.01. ist die Kantine geschlossen. Wir wünschen Ihnen schöne Feiertage! Ab Montag, 04.01., kochen wir wieder für Sie.",
         "bistro": "Bio-City",
         "type": "meat"
-      },
-      {
-        "name": "Kokos-Gemüsecurry mit Süßkartoffeln und Reis",
-        "price": "7,00 €",
-        "description": "",
-        "bistro": "Fraunhofer",
-        "type": "vegan"
-      },
-      {
-        "name": "Entenkeule mit Rotkohl und Klößen",
-        "price": "10,90 €",
-        "description": "",
-        "bistro": "Fraunhofer",
-        "type": "meat"
-      },
-      {
-        "name": "Apfel Crumble mit Vanillesoße",
-        "price": "2,50 €",
-        "description": "",
-        "bistro": "Fraunhofer",
-        "type": "vegetarian"
       },
       {
         "name": "Hefeklöße mit Vanille-Mohnsoße",
@@ -320,20 +285,6 @@
         "type": "meat"
       },
       {
-        "name": "Tortellini-Gemüsepfanne mit Pesto und Rucola",
-        "price": "7,00 €",
-        "description": "",
-        "bistro": "Fraunhofer",
-        "type": "vegetarian"
-      },
-      {
-        "name": "Bratwurst mit Kartoffelpüree und Sauerkraut",
-        "price": "7,50 €",
-        "description": "",
-        "bistro": "Fraunhofer",
-        "type": "meat"
-      },
-      {
         "name": "Chinakohlpfanne mit Gemüse",
         "price": "7,50 €",
         "description": "",
@@ -374,19 +325,19 @@
   },
   "bistros": {
     "Bio-City": {
-      "updatedAt": "2026-12-20T06:32:17.721Z"
+      "updatedAt": "2026-12-21T07:20:58.683Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-20T06:32:17.721Z"
+      "updatedAt": "2026-12-21T07:20:58.683Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-20T06:32:17.721Z"
+      "updatedAt": "2026-12-21T07:20:58.683Z"
     },
     "Nationalbibliothek": {
       "updatedAt": "2026-12-20T06:32:17.721Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-20T06:32:17.721Z"
+      "updatedAt": "2026-12-21T07:20:58.718Z"
     }
   }
 }
