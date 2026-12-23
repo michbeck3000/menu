@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:37:05.614Z",
+  "updatedAt": "2026-12-23T07:20:05.354Z",
   "days": {
     "monday": [
       {
@@ -38,18 +38,11 @@
         "type": "meat"
       },
       {
-        "name": "Blumenkohl-Nudelauflauf",
-        "price": "7,50 €",
+        "name": "Keine Daten vorhanden",
+        "price": "",
         "description": "",
         "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
-      },
-      {
-        "name": "Knacker mit Grünkohl und Kartoffeln",
-        "price": "8,00 €",
-        "description": "",
-        "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
+        "type": "meat"
       },
       {
         "name": "CHICKEN NUGGETS MIT POMMES FRITES",
@@ -133,18 +126,11 @@
         "type": "meat"
       },
       {
-        "name": "Gurkensalat mit Kartoffeln und Rührei",
-        "price": "7,50 €",
+        "name": "Keine Daten vorhanden",
+        "price": "",
         "description": "",
         "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
-      },
-      {
-        "name": "Gefüllte Paprikaschote mit Kartoffeln",
-        "price": "8,00 €",
-        "description": "",
-        "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
+        "type": "meat"
       },
       {
         "name": "KÄSESPÄTZLE MIT RÖSTZWIEBELN",
@@ -193,15 +179,8 @@
         "type": "meat"
       },
       {
-        "name": "Gemüselasagne",
-        "price": "7,50 €",
-        "description": "",
-        "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
-      },
-      {
-        "name": "Kasseler mit Sauerkraut und Kartoffelragout",
-        "price": "8,00 €",
+        "name": "Keine Daten vorhanden",
+        "price": "",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "meat"
@@ -239,15 +218,8 @@
         "type": "meat"
       },
       {
-        "name": "Hefeklöße mit Vanille-Mohnsoße",
-        "price": "7,50 €",
-        "description": "",
-        "bistro": "Nationalbibliothek",
-        "type": "meat"
-      },
-      {
-        "name": "Schnitzel mit Gemüse und Kartoffeln",
-        "price": "8,00 €",
+        "name": "Keine Daten vorhanden",
+        "price": "",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "meat"
@@ -285,15 +257,8 @@
         "type": "meat"
       },
       {
-        "name": "Chinakohlpfanne mit Gemüse",
-        "price": "7,50 €",
-        "description": "",
-        "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
-      },
-      {
-        "name": "Chinakohlpfanne mit Hühnchen und Gemüse",
-        "price": "8,00 €",
+        "name": "Keine Daten vorhanden",
+        "price": "",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "meat"
@@ -325,19 +290,19 @@
   },
   "bistros": {
     "Bio-City": {
-      "updatedAt": "2026-12-22T07:37:21.273Z"
+      "updatedAt": "2026-12-23T07:20:19.381Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-22T07:37:21.273Z"
+      "updatedAt": "2026-12-23T07:20:19.381Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-22T07:37:21.273Z"
+      "updatedAt": "2026-12-23T07:20:19.381Z"
     },
     "Nationalbibliothek": {
-      "updatedAt": "2026-12-20T06:32:17.721Z"
+      "updatedAt": "2026-12-23T07:20:19.381Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-22T07:37:21.291Z"
+      "updatedAt": "2026-12-23T07:20:19.381Z"
     }
   }
 }
