@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:43:34.610Z",
+  "updatedAt": "2026-12-26T07:21:09.230Z",
   "days": {
     "monday": [
       {
@@ -61,22 +61,8 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Linsensuppe mit Spinat dazu Fetakäse",
-        "price": "7,90 € (klein 5,10 €)",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegan"
-      },
-      {
-        "name": "Gemüsestrudel mit Kartoffelpürre mit Gemüse dazu Petersiliensauce",
-        "price": "8,60 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegetarian"
-      },
-      {
-        "name": "Hähnchenschnitzel dazu Nudeln mit Milanese Sauce mit Bacon",
-        "price": "8,60 €",
+        "name": "Ruhetag - geschlossen",
+        "price": "",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -149,22 +135,8 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Grünen Bohneneintopf mit Rindfleisch",
-        "price": "7,90 € (klein 5,10 €)",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Gemüse-Curry mit Roten Linsen dazu Quinoa",
-        "price": "8,60 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegan"
-      },
-      {
-        "name": "Puszta-Pfanne mit Wurstscheiben, Paprika, Schinken mit Reis",
-        "price": "8,60 €",
+        "name": "Ruhetag - geschlossen",
+        "price": "",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -241,7 +213,7 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Heiligabend – geschlossen",
+        "name": "Silvester - geschlossen",
         "price": "",
         "description": "",
         "bistro": "Tafelwerk",
@@ -280,7 +252,7 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "1. Weihnachtsfeiertag - geschlossen",
+        "name": "Neujahr - geschlossen",
         "price": "",
         "description": "",
         "bistro": "Tafelwerk",
@@ -290,19 +262,19 @@
   },
   "bistros": {
     "Bio-City": {
-      "updatedAt": "2026-12-25T07:43:42.538Z"
+      "updatedAt": "2026-12-26T07:21:20.376Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-25T07:43:42.538Z"
+      "updatedAt": "2026-12-26T07:21:20.376Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-25T07:43:42.538Z"
+      "updatedAt": "2026-12-26T07:21:20.376Z"
     },
     "Nationalbibliothek": {
-      "updatedAt": "2026-12-23T07:20:19.381Z"
+      "updatedAt": "2026-12-26T07:21:20.376Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-25T07:43:42.570Z"
+      "updatedAt": "2026-12-26T07:21:20.376Z"
     }
   }
 }
