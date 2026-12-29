@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:17:50.138Z",
+  "updatedAt": "2026-12-29T08:24:57.686Z",
   "days": {
     "monday": [
       {
@@ -262,19 +262,19 @@
   },
   "bistros": {
     "Bio-City": {
-      "updatedAt": "2026-12-28T08:18:11.421Z"
+      "updatedAt": "2026-12-29T08:25:06.156Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-28T08:18:11.421Z"
+      "updatedAt": "2026-12-29T08:25:06.156Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-28T08:18:11.421Z"
+      "updatedAt": "2026-12-29T08:25:06.156Z"
     },
     "Nationalbibliothek": {
-      "updatedAt": "2026-12-26T07:21:20.376Z"
+      "updatedAt": "2026-12-29T08:25:06.156Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-28T08:18:11.434Z"
+      "updatedAt": "2026-12-29T08:25:06.156Z"
     }
   }
 }
