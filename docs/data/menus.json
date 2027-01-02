@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:30:43.683Z",
+  "updatedAt": "2027-01-02T07:49:01.596Z",
   "days": {
     "monday": [
       {
@@ -61,8 +61,22 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Ruhetag - geschlossen",
-        "price": "",
+        "name": "Gelbe Erbseneintopf mit Röstzwiebeln",
+        "price": "7,90 € (klein 5,10 €)",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Gemüsebulette mit Mozzarella überbacken dazu Zuchiniragout und Kräuterkartoffeln",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegetarian"
+      },
+      {
+        "name": "Hähnchenschnitzel dazu gebackene Kartoffelecken und Salat",
+        "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -135,8 +149,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Ruhetag - geschlossen",
-        "price": "",
+        "name": "Hähnchen Gyros-Suppe mit griechischen Reisnudeln",
+        "price": "7,90 € (klein 5,10 €)",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Spätzle mit Röstzwiebeln dazu Blattsalatmischung",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Kleine Bratwürste mit dunkler Sauce, Sauerkraut und Kartoffelpüree",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Gebratene Entenkeule mit Möhrengemüse und Kroketten",
+        "price": "11,90 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -174,8 +209,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Ruhetag - geschlossen",
-        "price": "",
+        "name": "Graupeneintopf mit Schinken",
+        "price": "7,90 € (klein 5,10 €)",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Quorn Bratwurst mit Currysauce dazu Pommes frites",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Gebratene Fleischkäsescheibe mit Spiegelei dazu Bratkartoffeln und Krautsalat",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Lammhacksteaks mit grünen Bohnen in Rahm dazu Polenta",
+        "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -213,8 +269,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Silvester - geschlossen",
-        "price": "",
+        "name": "Kartoffeltopf mit Bohnen und Kasseler",
+        "price": "7,90 € (klein 5,10 €)",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Linsen-Karotten-Burger auf Blattspinat dazu gerösteten Blumenkohl",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Lachsragout mit Reis und Kaisergemüse",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "fish"
+      },
+      {
+        "name": "Rumpsteak mit Spargel und Gorgonzola überbacken dazu Kartoffeltaschen und Salat",
+        "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -252,8 +329,36 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Neujahr - geschlossen",
-        "price": "",
+        "name": "Indische Spinat-Kichererbsensuppe",
+        "price": "7,90 € (klein 5,10 €)",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Linsen Bolognese dazu Nudelauswahl",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Käse Sauce und Brokkoli dazu Nudelauswahl",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegetarian"
+      },
+      {
+        "name": "Tomaten-Schinken-Sauce mit Champignons dazu Nudelauswahl",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Rinderbolgnese dazu Nudelauswahl",
+        "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -262,19 +367,19 @@
   },
   "bistros": {
     "Bio-City": {
-      "updatedAt": "2027-01-01T08:31:00.134Z"
+      "updatedAt": "2027-01-02T07:49:07.674Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2027-01-01T08:31:00.134Z"
+      "updatedAt": "2027-01-02T07:49:07.674Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2027-01-01T08:31:00.134Z"
+      "updatedAt": "2027-01-02T07:49:07.674Z"
     },
     "Nationalbibliothek": {
       "updatedAt": "2027-01-01T08:31:00.134Z"
     },
     "Porta": {
-      "updatedAt": "2027-01-01T08:31:00.134Z"
+      "updatedAt": "2027-01-02T07:49:07.690Z"
     }
   }
 }
